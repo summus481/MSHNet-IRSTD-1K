@@ -1,6 +1,6 @@
 # 基于尺度与位置敏感损失的红外小目标检测研究
 
-本项目基于 [MSHNet 原始实现](https://github.com/ying-fu/MSHNet)，在 IRSTD-1K 上比较 IoU Loss 与 SLS Loss。两组实验共用网络结构、数据划分和多尺度监督设置。课程实验版提供训练、测试、损失曲线绘制及同一批测试图像的预测对比。项目内含图像和标注，不附带预训练权重。
+本项目基于 [MSHNet 原始实现](https://github.com/ying-fu/MSHNet)，在 IRSTD-1K 上比较 IoU Loss 与 SLS Loss。两组实验共用网络结构、数据划分和多尺度监督设置。课程实验提供训练、测试、损失曲线绘制及同一批测试图像的预测对比。项目内含图像和标注，不附带预训练权重。
 
 ![MSHNet 在三幅测试图像上的预测对比](figures/fig5_predictions.png)
 
