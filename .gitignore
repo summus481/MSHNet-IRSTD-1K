@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+runs/
+weight/
+*.pkl
+*.pth
+*.pt
+*.tar
+*.ckpt
+*.onnx
+*.zip
+.env
